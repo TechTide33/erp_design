@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Help Desk - Christ University ERP</title>
+  <link rel="stylesheet" href="css/helpdesk.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Christ ERP</h2>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="student.html">Students</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="finance.html">Finance</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li class="active"><a href="helpdesk.html">Help Desk</a></li>
+          <li><a href="profile.html">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="topbar">
+        <div class="search"><input type="text" placeholder="Search tickets..." /></div>
+        <div class="top-icons">
+          <span>🔔</span>
+          <span>👤</span>
+        </div>
+      </div>
+
+      <h2>Help Desk</h2>
+
+      <div class="faqs">
+        <details>
+          <summary>How do I reset my password?</summary>
+          <p>Click on “Forgot Password?” on the login page and follow the instructions.</p>
+        </details>
+        <details>
+          <summary>Where can I find my timetable?</summary>
+          <p>Visit the Timetable section in the sidebar to view your weekly schedule.</p>
+        </details>
+        <details>
+          <summary>Whom do I contact for finance issues?</summary>
+          <p>Reach out to the Finance desk using the "Raise a Ticket" button below.</p>
+        </details>
+      </div>
+
+      <button class="raise-btn">Raise a Ticket</button>
+
+      <h3>Your Tickets</h3>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Issue</th>
+            <th>Status</th>
+            <th>Response</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1243</td>
+            <td>Login not working</td>
+            <td class="open">Open</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td>#1220</td>
+            <td>Fee update not showing</td>
+            <td class="resolved">Resolved</td>
+            <td>Updated from backend</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>

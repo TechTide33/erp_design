@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F7F9FC;
+  color: #333;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #2F80ED;
+  color: #fff;
+  padding: 24px;
+}
+
+.sidebar h2 {
+  margin-bottom: 24px;
+  font-size: 22px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  margin: 16px 0;
+}
+
+.sidebar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.sidebar nav ul li.active a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.search input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.top-icons span {
+  font-size: 20px;
+  margin-left: 16px;
+  cursor: pointer;
+}
+
+h2 {
+  color: #2F80ED;
+  margin-bottom: 16px;
+}
+
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.timetable th,
+.timetable td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+.timetable th {
+  background-color: #e3f0ff;
+}
+
+.sync-btn {
+  margin-top: 24px;
+  background-color: #27AE60;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}

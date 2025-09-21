@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Christ University ERP Login</title>
+  <link rel="stylesheet" href="css/login.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <img src="assets/christ-logo.jpeg" alt="Christ Logo" class="logo" />
+      <h1>Christ University</h1>
+
+      <form onsubmit="return loginRedirect(event)">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+
+                <div class="role-toggle">
+          <label><input type="radio" name="role" checked /> Student</label>
+          <label><input type="radio" name="role" /> Faculty</label>
+          <label><input type="radio" name="role" /> Admin</label>
+        </div>
+
+
+        <button type="submit">Login</button>
+
+        <div class="bottom-links">
+          <a href="#">Forgot Password?</a>
+          <select>
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Kannada</option>
+          </select>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dummy redirect JS -->
+  <script>
+    function loginRedirect(event) {
+      event.preventDefault();
+
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      if (username && password) {
+        window.location.href = "dashboard.html";
+      } else {
+        alert("Please enter a valid username and password.");
+      }
+    }
+  </script>
+</body>
+</html>

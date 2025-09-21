@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Module - Christ University ERP</title>
+  <link rel="stylesheet" href="css/student.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Christ ERP</h2>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li class="active"><a href="student.html">Students</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="finance.html">Finance</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="helpdesk.html">Help Desk</a></li>
+          <li><a href="profile.html">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="topbar">
+        <div class="search"><input type="text" placeholder="Search students..." /></div>
+        <div class="top-icons">
+          <span>🔔</span>
+          <span>👤</span>
+        </div>
+      </div>
+
+      <h2>Student Records</h2>
+
+      <div class="filters">
+        <select><option>Department</option><option>BCA</option><option>BBA</option><option>BCOM</option></select>
+        <select><option>Semester</option><option>1</option><option>2</option><option>3</option></select>
+        <select><option>Status</option><option>Paid</option><option>Unpaid</option></select>
+        <button>Add Student</button>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Student ID</th>
+            <th>Department</th>
+            <th>Semester</th>
+            <th>Attendance %</th>
+            <th>Fee Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Aryan Sharma</td>
+            <td>21BCA1032</td>
+            <td>BCA</td>
+            <td>3</td>
+            <td>92%</td>
+            <td>Paid</td>
+            <td><button class="view-btn">View Profile</button></td>
+          </tr>
+          <tr>
+            <td>Diya Ramesh</td>
+            <td>22BBA1009</td>
+            <td>BBA</td>
+            <td>1</td>
+            <td>85%</td>
+            <td>Unpaid</td>
+            <td><button class="view-btn">View Profile</button></td>
+          </tr>
+          <tr>
+            <td>Karthik P</td>
+            <td>21BCOM2041</td>
+            <td>BCOM</td>
+            <td>3</td>
+            <td>78%</td>
+            <td>Paid</td>
+            <td><button class="view-btn">View Profile</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>

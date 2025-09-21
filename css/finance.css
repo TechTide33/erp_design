@@ -1,0 +1,190 @@
+/* ====== Layout ====== */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F7F9FC;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.layout {
+  display: flex;
+  width: 100%;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+  width: 220px;
+  background-color: #2F80ED;
+  color: #fff;
+  padding: 24px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h2 {
+  margin: 0 0 24px;
+  font-size: 22px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  margin: 16px 0;
+}
+
+.sidebar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.sidebar nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar nav ul li.active a {
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ====== Main ====== */
+.main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.search input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+.top-icons span {
+  font-size: 20px;
+  margin-left: 16px;
+  cursor: pointer;
+}
+
+.main h2 {
+  color: #2F80ED;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ====== Filters ====== */
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filters select,
+.filters button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: 'Inter', sans-serif;
+  background-color: white;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filters button {
+  background-color: #2F80ED;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+
+/* ====== Charts ====== */
+.charts {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  flex: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.chart-card img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.chart-label {
+  font-size: 14px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ====== Table ====== */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.data-table th,
+.data-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table th {
+  background: #f0f4ff;
+  color: #333;
+  font-weight: 600;
+}
+
+.data-table td.paid {
+  color: green;
+  font-weight: 600;
+}
+
+.data-table td.unpaid {
+  color: red;
+  font-weight: 600;
+}
+
+/* ====== Buttons ====== */
+.btn {
+  background-color: #2F80ED;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.secondary {
+  background-color: #FFA726;
+}

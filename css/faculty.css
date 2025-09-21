@@ -1,0 +1,158 @@
+/* ====== General Layout ====== */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F7F9FC;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.layout {
+  display: flex;
+  width: 100%;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+  width: 220px;
+  background-color: #2F80ED;
+  color: #fff;
+  padding: 24px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar nav ul li {
+  margin: 16px 0;
+}
+
+.sidebar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  display: block;
+  border-radius: 6px;
+}
+
+.sidebar nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar nav ul li.active a {
+  font-weight: 700;
+  text-decoration: underline;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ====== Main Content ====== */
+.main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* ====== Topbar ====== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.search input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 250px;
+  font-size: 14px;
+}
+
+.top-icons span {
+  font-size: 20px;
+  margin-left: 16px;
+  cursor: pointer;
+}
+
+/* ====== Heading ====== */
+.main h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: #2F80ED;
+}
+
+/* ====== Filters ====== */
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filters select,
+.filters button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Inter', sans-serif;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filters button {
+  background-color: #2F80ED;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+
+/* ====== Faculty Cards ====== */
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.faculty-card {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.faculty-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.faculty-card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #2F80ED;
+  margin-bottom: 8px;
+}
+
+.faculty-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings - Christ University ERP</title>
+  <link rel="stylesheet" href="css/profile.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Christ ERP</h2>
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="student.html">Students</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="finance.html">Finance</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a href="helpdesk.html">Help Desk</a></li>
+          <li class="active"><a href="profile.html">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="topbar">
+        <div class="search"><input type="text" placeholder="Search settings..." /></div>
+        <div class="top-icons">
+          <span>🔔</span>
+          <span>👤</span>
+        </div>
+      </div>
+
+      <h2>Profile & Settings</h2>
+
+      <div class="profile-card">
+        <img src="assets/profile-placeholder.png" alt="Profile Picture" class="profile-pic" />
+        <div class="info">
+          <h3>Admin Name</h3>
+          <p>Role: Administrator</p>
+          <p>Email: admin@christuniv.edu.in</p>
+        </div>
+      </div>
+
+      <form class="settings-form">
+        <label>Phone Number</label>
+        <input type="text" placeholder="Enter phone number" />
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter new password" />
+
+        <label>Preferred Language</label>
+        <select>
+          <option>English</option>
+          <option>Hindi</option>
+          <option>Kannada</option>
+        </select>
+
+        <div class="toggles">
+          <label><input type="checkbox" checked /> Enable Notifications</label>
+          <label><input type="checkbox" /> Dark Mode</label>
+        </div>
+
+        <div class="actions">
+          <button class="export">Export Profile as PDF</button>
+          <button class="logout">Logout</button>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>
